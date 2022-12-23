@@ -20,3 +20,10 @@ Leletnya aplikasi amikom one yang disesbabkan request secara terus menerus.
 Dan yang paling penting saya tidak takut akan tuntutan apapun terhadap amikom two.Untuk apa saya takut ketika semua source saya buka dan bisa dicek baik baik apakah saya melakukan tindak kejahatan.
 
 Web AmikomTWO muncul untuk sebagai bukti bahwa tingkat keamanan amikom one masih kurang, terdapat bug yang bisa mengakses data mahasiswa lain
+
+
+## Kenapa tidak kerja sama dengan IC Amikom?
+Saya males saja kontak dengan instansi.Karena biasanya prosesnya ribet. Apabila web ini di notice oleh mereka dan ingin kerja sama.boleh boleh saja
+
+## Bagaimana metode untuk mendapatkan endpoint api dan enkripsi amikom one?
+Ada dua cara yaitu menggunakan tehnik MiTM dan Reverse Engineering. mendapatkan endpoint cukup dengan menggunakan MiTM semuanya bisa ke expose lalu untuk enkripsi.kalian perlu membongkar aplikasi amikom one dan lakukan RE untuk mencari file enkripsinya lalu buatlah skematis dari hal tersebut. Saya melakukan RE nya kurang lebih 7 hari pada waktu itu karena perlu mempelajari cara kerja kotlin dan enkripsi pada kotlin terlebih dahulu
