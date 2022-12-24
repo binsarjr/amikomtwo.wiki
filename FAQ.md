@@ -30,3 +30,9 @@ Saya males saja kontak dengan instansi.Karena biasanya prosesnya ribet. Apabila 
 
 ## Bagaimana metode untuk mendapatkan endpoint api dan enkripsi amikom one?
 Ada dua cara yaitu menggunakan tehnik MiTM dan Reverse Engineering. mendapatkan endpoint cukup dengan menggunakan MiTM semuanya bisa ke expose lalu untuk enkripsi.kalian perlu membongkar aplikasi amikom one dan lakukan RE untuk mencari file enkripsinya lalu buatlah skematis dari hal tersebut. Saya melakukan RE nya kurang lebih 7 hari pada waktu itu karena perlu mempelajari cara kerja kotlin dan enkripsi pada kotlin terlebih dahulu
+
+
+## AmikomONE Error setelah login di AmikomTWO
+Memang pada dasarnya amiokm one tidak bisa digunakan pada dua device yang berbeda dan tentu saja ketika login di amikom two, amikom one kamu pastilah error.
+
+Hal tersebut bisa ditangani dengan menghapus data aplikasi amikom one pada menu setting masing masing smartphone.
